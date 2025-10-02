@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for react-easy-crop */
+.react-easy-crop-container {
+  background-color: #1f2937; /* A dark gray to match the theme */
+}
